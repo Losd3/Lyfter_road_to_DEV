@@ -1,0 +1,163 @@
+Ejercicios
+
+1. Cree un algoritmo para ver un video en Youtube. Sea lo más especifico posible.
+Respuesta: 
+    
+    Inicio
+    
+    Si tiene computadora o si tiene celular o si tiene televisor inteligente
+    
+    1. Tomar el dispositivo 
+    2. Encender el dispositivo 
+    3. Si el dispositivo tiene acceso a internet 
+        1. Celebre que el ICE esta funcionando 
+        
+        Sino:
+        
+        1. Abrir Configuracion o Ajustes 
+        2. Abrir Wifi 
+        3. Seleccione una red 
+    4. Abra un navegador 
+    5. En la barra de busqueda del navegador escriba youtube
+    6. Seleccione el primer resultado de la busqueda
+    7. En la barra de busqueda de Youtube ingrese el tema que le gustaria ver 
+    8. Seleccione el video que mas le llame la atencion.
+    
+    Sino:
+    
+    Pida un dipositivo prestado. 
+    
+    Fin
+    
+2. Cree un algoritmo que describa su rutina diaria. Use condiciones, condiciones multiples y ciclos.
+
+1 Inicio
+
+2 Si tengo 2 entrenamientos que hacer en el dia
+
+1. Me despierto a las 4:30am 
+2. Voy y entreno 
+
+Sino:
+
+1. Me despierto a las 5:55 am
+
+3 Enciendo mi computadora del trabajo 
+
+4 Mientras tenga casos con status de “Customer Update”
+
+1. Abrir el caso
+2. Revisar la respuesta del cliente 
+3. Si el cliente confirma que podemos cerrar el caso
+    1. Cerramos el caso 
+    2. Documentamos los pasos para cerrarlo 
+    3. Enviamos un correo al Cliente con un resumen del caso 
+4. Sino:
+    1. Verificamos errores y consultas del cliente
+    2. Investigamos los errores 
+    3. Implementamos cambios 
+    4. Enviamos correo de al cliente para verificar que el problema este solucionado
+
+5 Si hay estudio pendiente 
+
+1. Verificar material de estudio 
+2. Escribir el progreso en la libreta 
+
+Sino: 
+
+iii. Disfrutar el tiempo libre
+
+6 Ir al gimnasio 
+
+7 Volver a casa
+
+8 Si hay Cena
+
+1. Calentamos la cena 
+2. Servimos en la mesa
+3. Comemos 
+
+SINO: 
+
+1. Revisamos posibilidades de cena 
+2. Decidimos la cena a preparar 
+3. Cocinamos 
+4. Servimos en la mesa
+5.  Comemos 
+
+9 Tomamos una ducha 
+
+10 Dormimos 
+
+FIN
+
+Cree un algoritmo como preparar una fiesta sorpresa para un amigo o familiar. Considere si la persona está en casa o no, si los invitados ya llegaron o no, qué hacer mientras esperan, y cómo finaliza la fiesta 
+
+1. Inicio 
+2. Hacer lista de invitados 
+3. Definir posibles fechas
+4. Si todos tienen disponibilidad el mismo dia 
+    1. Continuar con la planeación
+    
+    Sino: 
+    
+    Cambiar La fecha
+    
+5. Escoger el Lugar 
+6. Si el Lugar tiene Piscina y si tiene Espacio y si permiten fiestas
+    1. Reservar el lugar 
+    
+    Sino:
+    
+    Encontrar otro lugar 
+    
+7. Verificar los planes de mi amigo para la fecha escogida 
+8. Si va a estar en la casa 
+    1. Solicitar a la novia que se lo lleve a tomar café 
+    
+    Sino: 
+    
+    Hablar para tener detalles
+    
+    Llevarlo de compras 
+    
+9. Escoger decoración 
+10. Escoger comida 
+11. Recoger cuota 
+12. Ir al lugar el dia de la fiesta antes de la hora pactada 
+13. Mientras la decoración y la comida no este lista 
+    1. Mantener al amigo alejado del lugar 
+    2. Terminar los detalles de decoración 
+    3. Terminar la comida
+14. Si están todos los invitados 
+    1. Continuar con el plan 
+    
+    Sino: 
+    
+    a. Jugar UNO. 
+    
+    b. Preparar bebidas 
+    
+    c. Socializar
+    
+    1. Mientras el amigo no esta 
+        1. Comer snacks 
+        2. Beber refrescos 
+        3. Hablar de los proyectos 
+        4. Jugar juego de mesa 
+    2. Recibir al Amigo 
+    3. Repartir la comida 
+    4. Si hay amigos que quiere cantar 
+        1. Preparar el Karaoke 
+        2. Premiar al mejor cantante 
+        
+        Sino:
+        
+        1. Poner música bailable. 
+    5. Cantar cumpleaños 
+    6. Despedir a los  invitados 
+    
+    FIN
+    
+
+Cree un algoritmo que represente cómo prepararse para un examen importante. Debe incluir una lista de actividades (leer, repasar, practicar), condiciones como si ya entendió la materia, o si tiene dudas, y un ciclo que se repita hasta sentirse listo

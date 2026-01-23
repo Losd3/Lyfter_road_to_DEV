@@ -1,0 +1,83 @@
+1. Cree un pseudocódigo que le pida un `precio de producto` al usuario, calcule su descuento y muestre el precio final tomando en cuenta que:
+    1. Si el precio es menor a 100, el descuento es del 2%. Done
+    2. Si el precio es mayor o igual a 100, el descuento es del 10%.
+    3. *Ejemplos*:
+        1. 120 → 108
+        2. 40 → 39.2
+
+inicio
+
+Definir `precio_producto`
+Definir `precio_total`
+`precio_producto` = 0
+Mostrar "Ingrese el Precio del Producto"
+Pedir `precio_producto`
+Si (`precio_producto` < 100) entonces
+`precio_total` = `precio_producto` * 0.2
+Sino
+`precio_total` = `precio_producto` * 0.10
+
+Finsi
+
+Mostrar "Total a pagar es "
+Mostrar `precio_total`
+Fin
+
+1. Cree un pseudocódigo que le pida un `tiempo en segundos` al usuario y calcule si es menor o mayor a 10 minutos. Si es menor, muestre cuantos segundos faltarían para llegar a 10 minutos. Si es mayor, muestre “*Mayor*”. Si es exactamente igual, muestre “*Igual*”.
+    1. *Ejemplos*:
+        1. 1040 → Mayor
+        2. 140 → 460
+        3. 600 → Igual
+        4. 599 → 1
+
+Inicio
+
+Definir `tiempo_usuario`
+Definir `diez_m`
+`diez_m` = 600
+
+Mostrar "Ingrese tiempo en Segundos: "
+Pedir `tiempo_usuario`
+Si (`tiempo_usuario` < `diez_m`) entonces
+`diez_m` = `diez_m` - `tiempo_usuario`
+Mostrar  "`tiempo_usuario` >>> Faltan `diez_m` para los 10 minutos"
+Sino
+Si (`tiempo_usuario` =`diez_m` ) entonces
+Mostrar `tiempo_usuario` “*Igual* 10 Minutos”
+Sino
+Mostrar “*Mayor*”
+
+```
+FinSi
+
+```
+
+FinSi
+Fin
+
+1. Cree un algoritmo que le pida un numero al usuario, y realice una suma de cada numero del 1 hasta ese número ingresado. Luego muestre el resultado de la suma.
+    1. 5 → 15 (1 + 2 + 3 + 4 + 5)
+    2. 3 → 6 (1 + 2 + 3)
+    3. 12 → 78 (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 + 11 + 12)
+
+Inicio
+
+Definir `num`
+Definir `count`
+
+`num` = 0
+`count` = 1
+`total` = 0
+
+Mostrar " Ingrese Numero: "
+Pedir `num`
+Mientras ( `count` < `num` y `count` != `num` ) entonces
+
+```
+total = total + count
+count = count + 1
+```
+
+FinMientras
+Mostrar total
+Fin
